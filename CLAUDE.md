@@ -1,6 +1,6 @@
 # Peidu website
 
-This repo is the public website for the Peidu iPhone app, served by GitHub Pages at
+This repo is the public website for the Peidu iPhone and iPad app, served by GitHub Pages at
 https://peidu.app/ (the custom domain is set by the `CNAME` file; DNS is at Cloudflare).
 It stays public and separate from the private app repo `peiduapp/peidu-ios`.
 
