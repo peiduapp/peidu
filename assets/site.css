@@ -382,3 +382,6 @@ img { max-width: 100%; height: auto; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* A heading that opens a card (Help "Still stuck?", About "Say hello") sits at its top. */
+.card > h2:first-child { margin-top: 0; }

@@ -18,9 +18,12 @@ It stays public and separate from the private app repo `peiduapp/peidu-ios`.
   the Chinese name appears, pair it with what the app does rather than using 陪读 alone.
 - **Keep light and dark mode.** Accent colour is `#4651B0` in light mode and `#A2ABF2` in dark
   mode, matching the app. Shared styles live in `assets/site.css`.
-- **Positioning.** Lead with "You can already speak it. Now you can read it." Peidu is for people
-  who can speak Chinese but never learned to read it. Do not frame it as a learn-Mandarin
-  app or a traveller app. No lessons, flashcards, streaks, or tutors.
+- **Positioning.** Lead with "Read the Chinese you grew up hearing." (the owner's choice,
+  2026-12-11). Peidu was made for people who grew up hearing Chinese at home and understand more
+  than they can read, often second-generation Chinese Americans; the moments to show are a kid's
+  Chinese-school homework and signs on a trip. Say once, gently, that it works for other learners
+  too. Do not frame it as a learn-Mandarin app or a traveller app. No lessons, flashcards,
+  streaks, or tutors.
 - **Keep the privacy page wording stable.** It is the text App Store Connect links to. Restyle
   freely, but change the words only when the owner asks, and update the "Last updated" date
   when you do.
@@ -40,10 +43,20 @@ It stays public and separate from the private app repo `peiduapp/peidu-ios`.
   the launch block out of the comment, and replace `APP_STORE_URL` with the real link.
 - **No price on the site.** Premium is described as a one-time unlock with no subscription. The
   App Store shows the price, so a price change never makes the site wrong. Do not add a number.
-- **Free allowances.** 10 free Closer Looks, 10 free saves, and one free Reader mode book of up
+- **Free allowances.** 10 free Closer Looks, 10 free saves, and one free book of up
   to 3 pages are mentioned on the home page and the Help page.
 
 ## Writing
+
+- **The owner's voice rules apply** (kept outside this repo; the main points): no em or en
+  dashes, plain words over puffed-up ones, no "It's not X, it's Y", no forced groups of three,
+  contractions are fine.
+- **Say privacy once and price once.** Privacy lives in the home page's privacy card and the
+  Privacy page; "one-time purchase" lives on the Premium card. Don't repeat either in headlines,
+  hero lists, Help answers, or the About page.
+- **Call it a book,** as the app's screens do (Start book, Book, Play book). Not "Reader mode".
+- **No bare email address as a section.** Point to Send Feedback in the app first, with the
+  address as the second way; the footer says "Contact".
 
 - **Short.** A headline, one line, and at most two bullets per feature; Help answers in one or
   two lines. Show with an example or a screenshot instead of explaining. Say each thing once.
