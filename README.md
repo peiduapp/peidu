@@ -1,7 +1,7 @@
 # Peidu website
 
 The public website for Peidu, the iPhone app that reads Chinese text through the camera and shows
-pinyin above and English below. Served by GitHub Pages at https://peidu.app/.
+pinyin under each character and English below. Served by GitHub Pages at https://peidu.app/.
 
 Plain HTML and CSS, no build step. Edit a file, merge to `main`, and GitHub Pages publishes it
 within a minute or two.

@@ -21,7 +21,8 @@ It stays public and separate from the private app repo `peiduapp/peidu-ios`.
 - **Positioning.** Lead with "Read the Chinese you grew up hearing." (the owner's choice,
   2026-12-11). Peidu was made for people who grew up hearing Chinese at home and understand more
   than they can read, often second-generation Chinese Americans; the moments to show are a kid's
-  Chinese-school homework and signs on a trip. Say once, gently, that it works for other learners
+  Chinese-school homework, and a menu when you want to order in Chinese. The pinyin sits under
+  each character, never "above" or "over" it. Say once, gently, that it works for other learners
   too. Do not frame it as a learn-Mandarin app or a traveller app. No lessons, flashcards,
   streaks, or tutors.
 - **Keep the privacy page wording stable.** It is the text App Store Connect links to. Restyle
