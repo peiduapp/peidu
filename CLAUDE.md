@@ -18,8 +18,8 @@ It stays public and separate from the private app repo `peiduapp/peidu-ios`.
   the Chinese name appears, pair it with what the app does rather than using 陪读 alone.
 - **Keep light and dark mode.** Accent colour is `#4651B0` in light mode and `#A2ABF2` in dark
   mode, matching the app. Shared styles live in `assets/site.css`.
-- **Positioning.** Lead with "Read the Chinese you grew up hearing." (the owner's choice,
-  2026-12-11). Peidu was made for people who grew up hearing Chinese at home and understand more
+- **Positioning.** Lead with "Read the Chinese you already know." (the owner's choice,
+  2026-12-14, replacing "Read the Chinese you grew up hearing.", which he found too exclusive). Peidu was made for people who grew up hearing Chinese at home and understand more
   than they can read, often second-generation Chinese Americans; the moments to show are a kid's
   Chinese school homework, and a menu when you want to order in Chinese. The pinyin sits under
   each character, never "above" or "over" it. Say once, gently, that it works for other learners
