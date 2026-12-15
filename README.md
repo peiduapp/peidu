@@ -20,10 +20,8 @@ within a minute or two.
 
 ## Common changes
 
-**Switch the home page from "coming soon" to the App Store badge.** Open `index.html` and find
-the comment that starts `HERO BUTTON`. Delete the block marked `cta-prelaunch`, remove the
-`<!--` and `-->` lines around the block marked `cta-launch`, and replace `APP_STORE_URL` with the
-app's App Store link.
+**The App Store link.** The badge on the home page links to https://apps.apple.com/app/id6846131900, and every page's
+`apple-itunes-app` line shows Safari's banner for the app. Keep both on any new page.
 
 **Change the Premium price.** Nothing to do here: the site shows no price on purpose. Change it in
 App Store Connect.
