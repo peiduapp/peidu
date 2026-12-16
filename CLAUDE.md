@@ -40,9 +40,10 @@ It stays public and separate from the private app repo `peiduapp/peidu-ios`.
 
 ## Things that change over time
 
-- **Launch state.** The hero button in `index.html` has two blocks: a "pre-launch" block that is
-  live, and a "launch" block inside an HTML comment. At launch, delete the pre-launch block, move
-  the launch block out of the comment, and replace `APP_STORE_URL` with the real link.
+- **Launched.** The hero button in `index.html` is Apple's App Store badge, linking to
+  https://apps.apple.com/app/id6846131900. Every page carries `<meta name="apple-itunes-app" content="app-id=6846131900">`,
+  which makes Safari on iPhone and iPad show a banner that opens Peidu in the App Store; keep it
+  on any new page.
 - **No price on the site.** Premium is described as a one-time unlock with no subscription. The
   App Store shows the price, so a price change never makes the site wrong. Do not add a number.
 - **Free allowances.** 10 free Closer Looks, 10 free saves, and one free book of up
